@@ -1,0 +1,175 @@
+#root {
+  margin: 0px;
+  padding: 0px;
+  text-align: center;
+}
+
+.logo {
+  border-radius: 50%;
+  padding: 5px;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  background-color: aqua;
+  width: 100%;
+}
+
+.navBar{
+  display: flex;
+  align-items: center;
+}
+
+.navBar a{
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.5rem;
+  padding: 5px;
+  margin:5px
+}
+
+.start{
+  width: 100%;
+  height: 100%;
+}
+
+.aboutSection {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fea041f7;
+  width: 100%;
+}
+
+.aboutSection div{
+  flex: 50%;
+}
+
+.aboutSection div h2{
+  color: blue;
+}
+
+.aboutSection div h3{
+  color: rgba(80, 11, 241, 0.573);
+}
+
+.banner{
+  width:500px;
+  height:300px;
+  padding: 10px;
+}
+
+.departmentSection {
+  display: flex;
+  justify-content: space-around;
+  padding:30px;
+  background-color: #72f561ef;
+}
+
+.departmentSection .box{
+  background-color: bisque;
+  padding: 30px;
+  height: 200px;
+  width: 150px;
+  border: black 2px solid;
+  border-radius: 5px;
+  align-content: center;
+}
+
+.reviewSection div{
+  border: black 1px dotted;
+  gap:0px;
+}
+
+.reviewHeader{
+  display: flex;
+}
+
+.empReviewHead{
+  width:50%;
+  background-color: #ffe4c4;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.clientReviewHead{
+  width:50%;
+  background-color: #face99;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+.reviewOverlay{
+  display: none;
+}
+
+.empReview{
+  background-color: #ffe4c4;
+}
+.clientReview{
+  background-color: #face99;
+}
+
+.footer{
+  display: flex;
+  justify-content: space-around;
+  background-color: #ffe4c4;
+  color: crimson;
+}
+
+.applySection form{
+  display: flex;
+  padding: 10px;
+  justify-content: space-around;
+  background-color: cornsilk;
+}
+
+.applySection form input, .applySection form button {
+  border: 1px solid black;
+  border-radius: 5px;
+}
+
+.footer a{
+  color: tomato;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  padding: 10px;
+  margin:15px
+}
+
+a:hover{
+  background-color: tomato;
+  color: whitesmoke;
+  border-radius: 25px;
+}
