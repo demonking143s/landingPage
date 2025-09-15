@@ -107,6 +107,11 @@
   align-content: center;
 }
 
+.box {
+  clip-path: shape(from 0% 0%, line to 100% 0%, line to 100% 80%, line to 80% 100%, line to 0% 100%, close);
+  border: black 2px solid;
+}
+
 .reviewSection div{
   border: black 1px dotted;
   gap:0px;
